@@ -1,0 +1,7 @@
+{
+  "name": "PrescribeWise PK",
+  "description": "An AI-powered medical prescription interpretation assistant for the Pakistani market, helping users understand their doctor's handwriting and find cost-effective brand alternatives.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
